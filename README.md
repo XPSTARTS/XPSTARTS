@@ -19,7 +19,7 @@
 
 <p>
   <strong>Backend:</strong> <code>ASP.NET Core</code> <code>Web API</code> <code>MVC</code> <code>C#</code> <code>EF Core</code> <code>SQL Server</code><br>
-  <strong>Frontend:</strong> <code>React</code> <code>JavaScript</code> <code>HTML</code> <code>CSS</code><br>
+  <strong>Frontend:</strong> <code>React</code> <code>JavaScript</code> <code>TypeScript</code> <code>HTML</code> <code>CSS</code><br>
   <strong>Architecture:</strong> <code>Clean Architecture</code> <code>MediatR</code> <code>Redis</code> <code>JWT</code> <code>REST APIs</code><br>
   <strong>Tools:</strong> <code>Git</code> <code>Docker</code> <code>Visual Studio</code> <code>Postman</code>
 </p>
