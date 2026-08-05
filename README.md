@@ -36,7 +36,7 @@
   <li>✔ Admin Dashboard & Product Management</li>
   <li>✔ SQL Server & Entity Framework Core</li>
 </ul>
-<p>🔗 <a href="https://wonderland-toys.vercel.app/">Live Demo</a> &nbsp; • &nbsp; 💻 <a href="https://github.com/XPSTARTS">Repository</a></p>
+<p>🔗 <a href="https://wonderland-toys.vercel.app/">Live Demo</a> &nbsp; • &nbsp; 💻 <a href="[https://github.com/XPSTARTS](https://github.com/XPSTARTS/wonderland-toy-store)">Repository</a></p>
 
 <hr>
 
@@ -47,7 +47,7 @@
   <li>✔ Entity Framework Core & SQL Server</li>
   <li>✔ Railway Deployment</li>
 </ul>
-<p>🔗 <a href="https://url-shortner-mvc-production.up.railway.app/">Live Demo</a> &nbsp; • &nbsp; 💻 <a href="https://github.com/XPSTARTS">Repository</a></p>
+<p>🔗 <a href="https://url-shortner-mvc-production.up.railway.app/">Live Demo</a> &nbsp; • &nbsp; 💻 <a href="[https://github.com/XPSTARTS](https://github.com/XPSTARTS/Url-Shortner-MVC)">Repository</a></p>
 
 <hr>
 
@@ -58,7 +58,7 @@
   <li>✔ Image Generation Utility</li>
   <li>✔ Cross-framework Integration</li>
 </ul>
-<p>💻 <a href="https://github.com/XPSTARTS">Repository</a></p>
+<p>💻 <a href="[https://github.com/XPSTARTS](https://github.com/XPSTARTS/TextToPng)">Repository</a></p>
 
 <hr>
 
