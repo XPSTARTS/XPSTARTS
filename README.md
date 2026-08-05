@@ -106,6 +106,4 @@
   <a href="https://github.com/XPSTARTS"><img src="https://img.shields.io/badge/GitHub-100000?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
 </p>
 
-<p align="center"><em>Portfolio coming soon</em></p>
-
 <p align="center">Thanks for visiting ⭐</p>
