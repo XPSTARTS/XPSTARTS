@@ -21,7 +21,7 @@
   <strong>Backend:</strong> <code>ASP.NET Core</code> <code>Web API</code> <code>MVC</code> <code>C#</code> <code>EF Core</code> <code>SQL Server</code><br>
   <strong>Frontend:</strong> <code>React</code> <code>JavaScript</code> <code>TypeScript</code> <code>HTML</code> <code>CSS</code><br>
   <strong>Architecture:</strong> <code>Clean Architecture</code> <code>MediatR</code> <code>Redis</code> <code>JWT</code> <code>REST APIs</code><br>
-  <strong>Tools:</strong> <code>Git</code> <code>Docker</code> <code>Visual Studio</code> <code>Postman</code>
+  <strong>Tools:</strong> <code>Git</code> <code>Docker</code> <code>Visual Studio</code> <code>Postman</code> <code>Swagger</code>
 </p>
 
 <hr>
@@ -36,7 +36,7 @@
   <li>✔ Admin Dashboard & Product Management</li>
   <li>✔ SQL Server & Entity Framework Core</li>
 </ul>
-<p>🔗 <a href="https://wonderland-toys.vercel.app/">Live Demo</a> &nbsp; • &nbsp; 💻 <a href="[https://github.com/XPSTARTS](https://github.com/XPSTARTS/wonderland-toy-store)">Repository</a></p>
+<p>🔗 <a href="https://wonderland-toys.vercel.app/">Live Demo</a> &nbsp; • &nbsp; 💻 <a href="https://github.com/XPSTARTS/wonderland-toy-store">Repository</a></p>
 
 <hr>
 
@@ -47,7 +47,7 @@
   <li>✔ Entity Framework Core & SQL Server</li>
   <li>✔ Railway Deployment</li>
 </ul>
-<p>🔗 <a href="https://url-shortner-mvc-production.up.railway.app/">Live Demo</a> &nbsp; • &nbsp; 💻 <a href="[https://github.com/XPSTARTS](https://github.com/XPSTARTS/Url-Shortner-MVC)">Repository</a></p>
+<p>🔗 <a href="https://url-shortner-mvc-production.up.railway.app/">Live Demo</a> &nbsp; • &nbsp; 💻 <a href="https://github.com/XPSTARTS/Url-Shortner-MVC">Repository</a></p>
 
 <hr>
 
@@ -58,7 +58,7 @@
   <li>✔ Image Generation Utility</li>
   <li>✔ Cross-framework Integration</li>
 </ul>
-<p>💻 <a href="[https://github.com/XPSTARTS](https://github.com/XPSTARTS/TextToPng)">Repository</a></p>
+<p>💻 <a href="https://github.com/XPSTARTS/TextToPng">Repository</a></p>
 
 <hr>
 
@@ -71,26 +71,6 @@
   <li>Built responsive user interfaces using React.</li>
   <li>Gained hands-on experience with enterprise development practices and clean architecture.</li>
 </ul>
-
-<hr>
-
-<h3 align="left"> 📊 GitHub Analytics</h3>
-
-<p align="center">
-  <!-- GitHub Stats with Light/Dark Mode Auto-Switching -->
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=XPSTARTS&show_icons=true&hide_border=true&bg_color=0d1117&title_color=3fb950&icon_color=3fb950&text_color=c9d1d9&ring_color=3fb950&cache_seconds=86400" height="160px" alt="GitHub Stats"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=XPSTARTS&show_icons=true&hide_border=true&bg_color=f6f8fa&title_color=1a7f37&icon_color=1a7f37&text_color=24292f&ring_color=1a7f37&cache_seconds=86400" height="160px" alt="GitHub Stats"/>
-    <img src="https://github-readme-stats.vercel.app/api?username=XPSTARTS&show_icons=true&hide_border=true&cache_seconds=86400" height="160px" alt="GitHub Stats"/>
-  </picture>
-  &nbsp;
-  <!-- Top Languages with Light/Dark Mode Auto-Switching -->
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=XPSTARTS&layout=compact&hide_border=true&bg_color=0d1117&title_color=3fb950&text_color=c9d1d9&cache_seconds=86400" height="160px" alt="Top Languages"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=XPSTARTS&layout=compact&hide_border=true&bg_color=f6f8fa&title_color=1a7f37&text_color=24292f&cache_seconds=86400" height="160px" alt="Top Languages"/>
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=XPSTARTS&layout=compact&hide_border=true&cache_seconds=86400" height="160px" alt="Top Languages"/>
-  </picture>
-</p>
 
 <hr>
 
